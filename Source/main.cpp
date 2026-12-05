@@ -6,6 +6,8 @@
 #include<windows.h>
 #include<io.h>
 
+//vc6.0转移到vs2022：把 gets 自动换成带长度的 gets_s
+#define gets(buf) gets_s(buf, sizeof(buf))
 
 //定义变量
 #define N 200

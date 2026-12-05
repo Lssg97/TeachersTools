@@ -29,7 +29,7 @@ void qd()//签到（可随时停止，其余人签到次数自动加1）
 {
 	side();
 	int i,v=0;
-	char a;
+	char ch;
 	
 	color(12);zuobiao(2,27);printf("到者请按y，未到者请按n！");
 	char q;
@@ -72,8 +72,8 @@ void qd()//签到（可随时停止，其余人签到次数自动加1）
 	printf("应出勤%d人，实出勤%d人",n,v);
 
 line3:
-	a=getch();
-	if(a=='\r')
+	ch=getch();
+	if(ch=='\r')
 	{
 		flag=1;
 		return;
